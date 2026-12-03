@@ -81,7 +81,15 @@ export default function App() {
         if (e.error) throw e.error;
         if (s.error) throw s.error;
         if (!active) return;
-        setAnnouncements(a.data || []); setEvents(e.data || []); setSermons(s.data || []);
+        setAnnouncements(a.data || []);
+        setEvents(e.data || []);
+        const sermonItems = s.data || [];
+        setSermons(sermonItems.length ? sermonItems : [{
+          id: 'featured-central-sermon',
+          title: 'Central MBC Sermon',
+          description: 'Watch this public sermon on the Central MBC YouTube channel.',
+          youtube_video_id: 'ljk4RgWur9I'
+        }]);
       } catch {
         if (active) setError('Church updates need an internet connection right now. Your saved devotionals remain available.');
       } finally { if (active) setLoading(false); }
