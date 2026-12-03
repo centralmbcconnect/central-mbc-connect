@@ -236,9 +236,10 @@ export default function App() {
               <button className="primary-button" disabled={busy}>{busy ? 'Signing in…' : 'Sign in securely'}</button>
             </form>
             <p className="help-text">
-              Need an account? Email <a href="mailto:centralmissionarybc1438@gmail.com?subject=Central%20MBC%20Connect%20access%20request">the church office</a>
-              or call <a href="tel:+15049474637">(504) 947-4637</a> to ask about member access.
+              Need an account? <a href="mailto:centralmissionarybc1438@gmail.com?subject=Central%20MBC%20Connect%20account%20request&body=Hello%2C%0A%0AI%20am%20requesting%20a%20Central%20MBC%20Connect%20account.%0A%0AName%3A%0AEmail%20address%20for%20the%20account%3A%0A%0APlease%20let%20me%20know%20how%20to%20verify%20my%20membership%20and%20receive%20access.%0A">Request access from a church administrator</a>.
+              Requests are reviewed before access is provided. Do not email a password.
             </p>
+            <p className="help-text">Need sign-in help? Call the church office at <a href="tel:+15049474637">(504) 947-4637</a>.</p>
           </>}
           {memberMessage && <p className="status-copy" role="status">{memberMessage}</p>}
         </div>
