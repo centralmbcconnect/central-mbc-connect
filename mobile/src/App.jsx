@@ -235,7 +235,10 @@ export default function App() {
               <label>Password<input type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} /></label>
               <button className="primary-button" disabled={busy}>{busy ? 'Signing in…' : 'Sign in securely'}</button>
             </form>
-            <p className="help-text">Need help with access? Contact the church office at <a href="tel:+15049474637">(504) 947-4637</a>.</p>
+            <p className="help-text">
+              Need an account? Email <a href="mailto:centralmissionarybc1438@gmail.com?subject=Central%20MBC%20Connect%20access%20request">the church office</a>
+              or call <a href="tel:+15049474637">(504) 947-4637</a> to ask about member access.
+            </p>
           </>}
           {memberMessage && <p className="status-copy" role="status">{memberMessage}</p>}
         </div>
